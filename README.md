@@ -25,9 +25,29 @@ It wrote the code, ran away, and now the game is unplayable.
 
 ## 📝 Document Your Experience
 
-- [ ] Describe the game's purpose.
-- [ ] Detail which bugs you found.
-- [ ] Explain what fixes you applied.
+Game purpose: A number guessing game where the player picks a difficulty, then tries to guess a secret number within a certain number of attempts. The game should give correct hints (higher/lower) and keep the secret number consistent throughout the round.
+
+Bugs I found:
+
+Hints were backwards (said "Too high" when guess was lower).
+
+The displayed range didn't match the actual secret range for the chosen difficulty.
+
+The restart button didn't clear the "out of attempts" message properly.
+
+The secret number kept changing every time you submitted a guess because it wasn't stored in session state.
+
+Fixes I applied:
+
+Fixed the hint logic in check_guess inside logic_utils.py.
+
+Stored the secret number and game state in st.session_state so they persist across reruns.
+
+Corrected the range display to reflect the actual difficulty range.
+
+Refactored the range and hint functions into logic_utils.py and updated imports.
+
+Added pytest cases to verify the hint logic and range behavior.
 
 ## 📸 Demo
 
