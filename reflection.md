@@ -36,6 +36,7 @@ To decide whether a bug was fixed, I ran the game and replayed it in a similar w
 
 - How would you explain Streamlit "reruns" and session state to a friend who has never used Streamlit?
 
+Imagine Streamlit runs your entire script from top to bottom every time you click a button or move a slider. That means any variable you create gets wiped out unless you store it somewhere special. That "somewhere special" is called session state, it's like a backpack that holds onto values between reruns. If you don't use session state, your secret number will keep resetting and your score will disappear, which is exactly what was happening in the buggy game.
 ---
 
 ## 5. Looking ahead: your developer habits
@@ -44,3 +45,5 @@ To decide whether a bug was fixed, I ran the game and replayed it in a similar w
   - This could be a testing habit, a prompting strategy, or a way you used Git.
 - What is one thing you would do differently next time you work with AI on a coding task?
 - In one or two sentences, describe how this project changed the way you think about AI generated code.
+
+One habit I want to keep is writing a small automated test for every bug I fix it gives me confidence that the fix really works and that I won't break it later. Next time, I'll be more specific with my prompts from the start, instead of letting the AI overcomplicate things, and I'll double-check that file changes actually happened. This project showed me that AI-generated code can be a huge time‑saver, but you absolutely have to read it carefully, test it, and sometimes override it ,the human still needs to be in charge
